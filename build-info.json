@@ -1,0 +1,18 @@
+{
+  "builtAt": "2026-12-02T22:08:15.568Z",
+  "commit": "2f3eedc005fc6f9f0bb6b5de7387e86a9784f365",
+  "commitShort": "2f3eedc",
+  "branch": "master",
+  "tree": "078b775ada361246428a37fb2192a4744c386f7f",
+  "dirty": false,
+  "seed": 123,
+  "certifiedAt": "2026-09-06T00:18:33.707Z",
+  "manifestSha": "22aacfa16db8c5519e9dc334f519622f54c1199d382e34fe4fc224aab93b66ff",
+  "swVersion": "qdrops-20261202-170815",
+  "assets": [
+    "/assets/charts-C8K6gExp.js",
+    "/assets/index-CPDGS6UC.js",
+    "/assets/index-Dguub-l2.css",
+    "/assets/react-BLE9MYGh.js"
+  ]
+}
